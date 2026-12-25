@@ -1,0 +1,85 @@
+# MACHINE ROUNDS: your AI and technology vlog
+# Copy a block, change the words, keep three dashes between posts. Newest first.
+# Video: paste a YouTube link if you filmed one. Leave any line empty if you don't need it.
+
+Title: Faster reports, same wait for a CT
+Tag: Imaging
+Number: 53 days
+Label: median time to CT, with or without AI
+Text: LungIMPACT randomized more than 93,000 primary care chest X-rays in five NHS trusts. AI moved suspicious films to the front of the queue. Reports came back sooner, 34 hours instead of 47. Patients did not reach CT or a lung cancer diagnosis any faster.
+Catch: Only the reporting step changed. The rest of the pathway stayed the same.
+Take: Speeding up one step does not help if the queue is somewhere else.
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13190311
+Video:
+
+---
+
+Title: We showed the risk. Nothing changed.
+Tag: Deterioration
+Number: 10,422
+Label: hospital visits, no significant difference
+Text: The CoMET trial randomized groups of beds on cardiology and surgery wards. Half displayed an AI risk score that refreshed every 15 minutes. Hours free of deterioration were not significantly different.
+Catch: One center, and a passive display. No one was told what to do with the score.
+Take: A prediction is not a treatment. Ask what happens after the alert.
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12923516/
+Video:
+
+---
+
+Title: When the AI is wrong, we follow it
+Tag: Human factors
+Number: 73% to 62%
+Label: diagnostic accuracy with a biased AI
+Text: In a randomized vignette study, 457 clinicians assessed patients with acute respiratory failure. A standard AI raised accuracy by about 3 points. A deliberately biased one lowered it by 11. Showing the AI's explanation did not significantly repair the damage.
+Catch: Online cases, not real patients.
+Take: "A human is in the loop" is not a safety plan by itself.
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10731487
+Video:
+
+---
+
+Title: The sepsis alert that missed two in three
+Tag: Sepsis
+Number: 33%
+Label: sensitivity at the usual alert threshold
+Text: Michigan Medicine tested the Epic Sepsis Model on 38,455 hospitalizations. The area under the curve was 0.63. It alerted on 18% of patients, and only 12% of those had sepsis.
+Catch: One academic center, and sepsis definitions are still debated.
+Take: Test the tool on your own patients before you trust the brochure.
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8218233
+Video:
+
+---
+
+Title: A sepsis alert that may have helped
+Tag: Sepsis
+Number: 1.9 points
+Label: lower in-hospital sepsis mortality after launch
+Text: UC San Diego put COMPOSER, a deep learning sepsis model, into two emergency departments and compared outcomes before and after in 6,217 patients. Deaths fell and bundle compliance rose by 5 points.
+Catch: Before and after, not randomized. Other things may have changed too.
+Take: Promising, and worth a randomized trial.
+Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10805720/
+Video:
+
+---
+
+Title: An AI tutor for bronchoscopy
+Tag: Bronchoscopy
+Number: 7.9 seconds
+Label: faster between airway segments
+Text: Forty critical care physicians had 30 minutes of simulator training, from an AI system or an expert tutor. The AI group moved between segments faster. Completeness was not significantly different.
+Catch: A simulator, not patients. The manufacturer supplied it, and nobody tested whether the skill lasted.
+Take: A good practice partner. Not yet proof of safer bronchoscopy.
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12047642/
+Video:
+
+---
+
+Title: More nodules found
+Tag: Imaging
+Number: 0.59% vs 0.25%
+Label: actionable nodules detected, AI vs no AI
+Text: In 10,476 people having health checkups, radiologists were randomized to read chest X-rays with or without AI. With AI they found more than twice as many actionable nodules.
+Catch: One center, open label. Finding more nodules is not the same as saving lives.
+Take: A real gain in detection. The next question is outcomes.
+Source: https://pubmed.ncbi.nlm.nih.gov/36749213
+Video:

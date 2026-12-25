@@ -1,0 +1,44 @@
+# WORTH IT?: value-based care posts
+# Same rules: copy a block, change the words, keep three dashes between posts.
+
+Title: The treatment almost nobody gets
+Tag: COPD
+Number: 1.5%
+Label: started pulmonary rehab within 90 days
+Text: Among 197,376 Medicare patients hospitalized for COPD, very few started rehab within 90 days. One-year mortality was 7.3% in those who did and 19.6% in everyone else.
+Catch: Observational. Fitter patients are more likely to get to rehab, and adjustment cannot remove all of that.
+Take: Ask about rehab before discharge, not at the next clinic visit.
+Source: https://pubmed.ncbi.nlm.nih.gov/32396181/
+
+---
+
+Title: Fewer readmissions. Then what?
+Tag: Policy
+Number: 20.5% to 18.7%
+Label: 30-day COPD readmissions under the federal penalty program
+Text: Medicare began penalizing hospitals for excess readmissions, and COPD joined the list in 2014. Readmissions fell. In the same national cohort, 30-day mortality after discharge went from 6.9% to 7.3%.
+Catch: This shows an association. It does not prove the penalty caused deaths.
+Take: If you pay for one number, watch the others.
+Source: https://www.pubmed.ncbi.nlm.nih.gov/32871097
+
+---
+
+Title: What is a breakthrough drug worth?
+Tag: Pulmonary hypertension
+Number: $17,900 to $35,400
+Label: yearly price that would match the benefit, per ICER
+Text: ICER reviewed sotatercept before launch. Its panel voted 13 to 0 that the drug helps. It then estimated what yearly price would meet common cost-effectiveness thresholds.
+Catch: The report came before the ZENITH and HYPERION trials, so newer evidence could change the estimate.
+Take: A drug can clearly work and still be hard to afford. Both facts belong in the conversation.
+Source: https://icer.org/assessment/pulmonary-arterial-hypertension-2023/
+
+---
+
+Title: The test you order because it is 5 a.m.
+Tag: ICU
+Number: No. 1
+Label: on the Choosing Wisely critical care list
+Text: The critical care societies' first recommendation is simple. Do not order tests at regular intervals, such as every day. Order them to answer a clinical question.
+Catch: Some patients do need daily labs. The point is to decide, not to default.
+Take: On rounds tomorrow, ask what each morning lab will change.
+Source: https://vivo.weill.cornell.edu/display/pubid25271745

@@ -1,0 +1,37 @@
+# PULMTALKS EPISODES
+# To add a Spotify link: in Spotify press Share, then Copy episode link, and paste it after "Spotify:"
+# Each episode is one block. Keep the line with three dashes between blocks.
+# Notes can be as long as you like. Start a line with "- " to make a bullet point.
+
+Title: Pleural effusions
+Guest:
+Spotify:
+Notes:
+
+---
+
+Title: Mechanical ventilation
+Guest:
+Spotify:
+Notes:
+
+---
+
+Title:
+Guest:
+Spotify:
+Notes:
+
+---
+
+Title:
+Guest:
+Spotify:
+Notes:
+
+---
+
+Title:
+Guest:
+Spotify:
+Notes:
