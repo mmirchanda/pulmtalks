@@ -1,9 +1,9 @@
 # HOME PAGE BANNER
 # Change these four lines whenever you have something new. To hide the banner, leave Title empty.
 # Link can be a web address, or a page on this site:
-#   #podcast   #game   #lab   #machine-rounds   #worth-it   #host   #ph
+#   #podcast   #game   #shock   #lab   #machine-rounds   #worth-it   #host   #ph
 
-Title: New: Vent Master
-Text: Six patients, one ventilator. Can you keep them all alive?
+Title: New: Shock Master
+Text: Seven patients in shock. Find the problem before the pressure finds you.
 Button: Play now
-Link: #game
+Link: #shock

@@ -30,6 +30,8 @@ Copy a whole block, paste it below, and change the words. Keep a line with `---`
 
 The **Latest** row on the home page updates itself: the last episode with a Spotify link, and the first post in each of the other two files. Put new episodes at the bottom and new posts at the top.
 
+**Vent Master** and **Shock Master** need no editing. They are teaching simulators built into the site.
+
 **Trial Radar** needs no editing. It searches PubMed each time someone opens it.
 
 If something looks wrong, open the file on GitHub, press **History**, and copy back an earlier version.

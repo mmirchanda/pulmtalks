@@ -51,3 +51,14 @@ footer.blue{background:#153f82}.bio svg{background:#8fcbf5;border-radius:28px;pa
 #banner:not([hidden]){display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;background:var(--coral);color:#2a0d0a;padding-top:12px;padding-bottom:12px;font-size:18px}#banner b{font:800 23px/1.2 "Baloo 2",system-ui,sans-serif;margin-right:8px}#banner .btn{background:#0a1f44;color:#fff}
 .late{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}.late a{background:#174a97;border-radius:24px;padding:22px;color:#fff;text-decoration:none;display:flex;flex-direction:column;min-height:170px}.late a:hover{outline:3px solid var(--coral)}.late small{font-size:15px;font-weight:700;color:var(--link)}.late b{font:800 25px/1.15 "Baloo 2",system-ui,sans-serif;margin:6px 0 auto}.late span{color:var(--pale);margin-top:14px;font-size:16px}@media(max-width:760px){.late{grid-template-columns:minmax(0,1fr)}.late a{min-height:130px}}
 .radar{list-style:none;padding:0;margin:14px 0 0}.radar li{padding:18px 0;border-top:1px solid var(--line)}.radar a{display:block;font:800 21px/1.25 "Baloo 2",system-ui,sans-serif;color:#fff;max-width:80ch;text-underline-offset:4px}.radar span{display:block;margin-top:6px;color:var(--soft);font-size:16px}#rd-t{margin-top:22px}#rd-t [aria-pressed=true]{background:var(--coral);border-color:var(--coral);color:#2a0d0a}
+
+.doors .d5{background:#3474d4}.d1{background:var(--coral);color:#2a0d0a}
+.nums6.n11{grid-template-columns:repeat(13,minmax(0,1fr));gap:6px 10px}.nums6.n11 b{font-size:22px}.nums6.n11 span{font-size:12px}
+.mon .src{margin-top:8px;color:var(--soft);font-size:13px}
+.acts2.a6{grid-template-columns:repeat(6,minmax(0,1fr))}.ctls.c6{grid-template-columns:repeat(6,minmax(0,1fr))}
+.dh{margin:18px 0 8px}#sm-cv{width:100%;height:340px;display:block}
+#sm-heart{transform-box:fill-box;transform-origin:50% 70%;transition:transform .05s linear}
+@media(max-width:1100px){.nums6.n11{grid-template-columns:repeat(7,minmax(0,1fr))}.acts2.a6,.ctls.c6{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){.nums6.n11{grid-template-columns:repeat(5,minmax(0,1fr))}#sm-cv{height:250px}}
+@media(max-width:640px){.nums6.n11{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px 6px}.nums6.n11 b{font-size:17px}.nums6.n11 span{font-size:11px}
+.acts2.a6,.ctls.c6{grid-template-columns:repeat(2,minmax(0,1fr))}.acts2.a6 .co{grid-column:span 2}#sm-cv{height:165px}}
