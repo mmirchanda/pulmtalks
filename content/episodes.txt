@@ -3,24 +3,39 @@
 # Each episode is one block. Keep the line with three dashes between blocks.
 # Notes can be as long as you like. Start a line with "- " to make a bullet point.
 
-Title: Pleural effusions
+Title: Understanding pleural effusions
 Guest:
-Spotify:
-Notes:
+Spotify: https://open.spotify.com/episode/7gsRG4ThMFdcQ6YrOx3r30
+Notes: In our first episode, we break down pleural effusions: how to recognize them, work through the differential, and decide when to tap, when to watch, and when to call interventional pulmonology.
+
+- The physiology behind fluid accumulation
+- Transudate or exudate, and Light's criteria
+- Imaging pearls
+- Common pitfalls on the wards and in the ICU
 
 ---
 
-Title: Mechanical ventilation
+Title: Mechanical ventilation and special populations
 Guest:
-Spotify:
-Notes:
+Spotify: https://open.spotify.com/episode/1VBevQhaHNRQ7yhu1EGhH8
+Notes: We start with the fundamentals, then look at how ventilator management changes from one patient to the next.
+
+- Initial settings and modes: volume control, pressure control, SIMV and PSV
+- Troubleshooting high peak pressures and auto-PEEP
+- ARDS, COPD, obesity, neuromuscular disease and pregnancy
 
 ---
 
-Title:
+Title: Asthma in critical care: assessment, escalation and ventilatory management
 Guest:
-Spotify:
-Notes:
+Spotify: https://open.spotify.com/episode/4gS4N3xCdAgH5WaAkuT9xc
+Notes: Managing severe asthma in the critical care setting, from the first warning signs to the ventilator.
+
+- Recognizing impending respiratory failure and reading the blood gas
+- Escalating bronchodilators and adjunctive therapy
+- Deciding when to intubate
+- Dynamic hyperinflation, auto-PEEP and permissive hypercapnia
+- Common pitfalls that worsen outcomes
 
 ---
 
