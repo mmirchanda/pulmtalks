@@ -1,0 +1,47 @@
+# INFOGRAPHICS
+# 1. Upload the picture to the "infographics" folder.  2. Copy a block here and change the words.
+# Image: the exact file name, including capital letters. Keep three dashes between posts. Newest first.
+# Alt: one sentence saying what the picture shows, for people who cannot see it.
+
+Title: Bronchiectasis: the daily workup
+Tag: Bronchiectasis and NTM
+Image: bronchiectasis-daily-workup.png
+Text: Five steps from first CT to MAC, checked against the CHEST 2026, ERS 2025 and 2020 NTM guidelines.
+Alt: A five step guide to bronchiectasis. Suspect it, read the CT, find the cause, treat, and what to do if it is MAC, including drug choices with and without cavities. Ends with when to refer and references.
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13796974/
+
+---
+
+Title: Bronchiectasis: what changed
+Tag: Bronchiectasis and NTM
+Image: bronchiectasis-what-changed.png
+Text: The 2025 and 2026 guideline changes, and the trials worth reading: ASPEN, EMBRACE, BAT, BLESS, PROMIS, CLEAR, CONVERT, ENCORE and MAC2v3.
+Alt: A list of what changed in the ERS 2025 and CHEST 2026 bronchiectasis guidelines, followed by the main result of each key trial and references.
+Source: https://publications.ersnet.org/content/erj/66/6/2501126
+
+---
+
+Title: Pre-capillary or post-capillary?
+Tag: Pulmonary hypertension
+Image: ph-wedge-and-pvr.png
+Text: Two numbers from the right heart cath sort PH into its hemodynamic types.
+Alt: A two by two grid. With wedge 15 or less, PVR above 2 is pre-capillary PH and PVR 2 or less is unclassified. With wedge above 15, PVR above 2 is combined PH and PVR 2 or less is isolated post-capillary PH.
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9949382/
+
+---
+
+Title: Four kinds of shock
+Tag: Critical care
+Image: four-kinds-of-shock.png
+Text: The classic patterns of output, resistance, venous pressure and venous oxygen. Some patients have more than one.
+Alt: A table of shock types. Hypovolemic has low cardiac index, high resistance, low CVP and low ScvO2. Cardiogenic has low index, high resistance, high CVP and low ScvO2. Obstructive has low index, high or normal resistance, high CVP and low or normal ScvO2. Distributive has high or normal index, low resistance, low or normal CVP and high ScvO2.
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10606987/
+
+---
+
+Title: Transudate or exudate?
+Tag: Pleural disease
+Image: lights-criteria.png
+Text: Light's criteria on one page, with the trap that catches people on diuretics.
+Alt: Light's criteria. The fluid is an exudate if any one is true. Fluid to serum protein ratio above 0.5, fluid to serum LDH ratio above 0.6, or fluid LDH above two thirds of the upper limit of normal for serum.
+Source: https://www.aafp.org/pubs/afp/issues/2006/0401/p1211.html
