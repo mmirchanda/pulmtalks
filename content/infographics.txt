@@ -3,6 +3,24 @@
 # Image: the exact file name, including capital letters. Keep three dashes between posts. Newest first.
 # Alt: one sentence saying what the picture shows, for people who cannot see it.
 
+Title: Asthma in the ICU: before the tube
+Tag: Asthma
+Image: asthma-before-the-tube.png
+Text: Why patients crash, how to read the gas, the first hour and BiPAP. Updated for GINA 2026.
+Alt: A guide to severe asthma before intubation. Auto-PEEP, why a normal PCO2 is a warning, first hour drug doses, when to try BiPAP and when to stop, and what GINA 2026 changed, with references.
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13852692/
+
+---
+
+Title: Asthma in the ICU: on the ventilator
+Tag: Asthma
+Image: asthma-on-the-ventilator.png
+Text: Safe intubation, settings that let the lung empty, what to do when blood pressure crashes, ECMO and discharge.
+Alt: A guide to severe asthma on the ventilator. Preparing for intubation, three bars showing that slower rates give more time to exhale, starting settings, steps for a blood pressure crash, rescue options and discharge, with references.
+Source: https://www.mdpi.com/2077-0383/13/3/859
+
+---
+
 Title: Bronchiectasis: the daily workup
 Tag: Bronchiectasis and NTM
 Image: bronchiectasis-daily-workup.png
