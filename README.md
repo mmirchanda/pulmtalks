@@ -17,6 +17,15 @@ You never need to write code. Everything you will change is in the **content** f
 3. Paste the link after `Spotify:`. Add a title, guest and show notes in the same block.
 4. Press **Commit changes**. The player appears on your site within a few minutes.
 
+## Add an infographic
+
+1. Save the picture as a PNG or JPG with a simple name, such as `ards-basics.png`. Tall pictures (1080 x 1350) look best.
+2. On GitHub, open the `infographics` folder. Press **Add file**, then **Upload files**. Drop the picture in and press **Commit changes**.
+3. Open `content`, then `infographics.txt`. Press the **pencil**. Copy a block, paste it at the top, and change the words. After `Image:` type the file name exactly, including capital letters.
+4. Press **Commit changes**. It appears within a few minutes.
+
+Once you have more than six, topic buttons appear by themselves, made from the `Tag:` lines.
+
 ## Add an episode or a post
 
 Copy a whole block, paste it below, and change the words. Keep a line with `---` between blocks.
@@ -25,6 +34,7 @@ Copy a whole block, paste it below, and change the words. Keep a line with `---`
 |---|---|
 | Home page banner | `content/banner.txt` |
 | Podcast episodes and show notes | `content/episodes.txt` |
+| Infographics | `content/infographics.txt`, with the pictures in the `infographics` folder |
 | AI and technology vlog | `content/machine-rounds.txt` |
 | Value-based care posts | `content/worth-it.txt` |
 
