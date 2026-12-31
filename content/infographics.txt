@@ -3,6 +3,60 @@
 # Image: the exact file name, including capital letters. Keep three dashes between posts. Newest first.
 # Alt: one sentence saying what the picture shows, for people who cannot see it.
 
+Title: Ventilation at a glance
+Tag: Mechanical ventilation
+Image: ventilation-at-a-glance.png
+Text: Starting settings for eleven kinds of patient, plus tidal volume by height.
+Alt: A list of eleven patient types with starting tidal volume, PEEP, rate, CO2 and oxygen goals, followed by a table of tidal volume by height for women and men.
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/
+
+---
+
+Title: Ventilator basics
+Tag: Mechanical ventilation
+Image: ventilator-basics.png
+Text: Four settings, four modes, and how to read peak and plateau pressure.
+Alt: A guide to FiO2, PEEP, rate and tidal volume, four common ventilator modes, and a pressure curve showing peak 28, plateau 22, PEEP 8 and driving pressure 14.
+Source: https://pubmed.ncbi.nlm.nih.gov/10793162/
+
+---
+
+Title: Ventilation in ARDS and on ECMO
+Tag: Mechanical ventilation
+Image: ventilation-ards-ecmo.png
+Text: Four limits to stay inside, what to add when oxygen is poor, and how to rest the lung on ECMO.
+Alt: ARDS limits for tidal volume, plateau and driving pressure, steps for low oxygen where ATS and ESICM agree or differ, and bars showing lower ventilator settings on ECMO.
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/
+
+---
+
+Title: Ventilation: COPD, obesity, pregnancy
+Tag: Mechanical ventilation
+Image: ventilation-airtrapping-obesity-pregnancy.png
+Text: Time to exhale, a heavy chest wall, and why a CO2 of 40 is high in pregnancy.
+Alt: Three sections. Trapped air in COPD and asthma and how slower rates help, how the chest wall takes part of the plateau pressure in obesity, and oxygen and CO2 goals in pregnancy.
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7652057/
+
+---
+
+Title: Ventilation: brain, transplant, blood
+Tag: Mechanical ventilation
+Image: ventilation-brain-transplant-blood.png
+Text: CO2 and the brain, sizing breaths to the donor, severe anemia, and smoke inhalation.
+Alt: Four sections. CO2 and oxygen targets in brain injury with the PROLABI trial, tidal volume from donor size after lung transplant, dissolved oxygen in severe anemia, and treating carbon monoxide and cyanide.
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7655906/
+
+---
+
+Title: Ventilation trials to know
+Tag: Mechanical ventilation
+Image: ventilation-trials.png
+Text: Twelve studies from ARMA to UK-ROX, with the main result of each.
+Alt: A list of twelve ventilation studies from 2000 to 2025 with bars comparing the main result in each group.
+Source: https://pubmed.ncbi.nlm.nih.gov/10793162/
+
+---
+
 Title: Asthma in the ICU: before the tube
 Tag: Asthma
 Image: asthma-before-the-tube.png
