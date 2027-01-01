@@ -45,3 +45,6 @@ The **Latest** row on the home page updates itself: the last episode with a Spot
 **Trial Radar** needs no editing. It searches PubMed each time someone opens it.
 
 If something looks wrong, open the file on GitHub, press **History**, and copy back an earlier version.
+
+## Guides (readable pages for Google)
+Each infographic also has a page in the `guides` folder, with the same words as text. If you change the medical wording in a picture, change its guide page too. To link a new one, add a `Page: guides/your-file.html` line in `content/infographics.txt` and add its address to `sitemap.xml`. Keep `googlee7dd4cf92f5e283f.html`: Google uses it to confirm you own the site.
