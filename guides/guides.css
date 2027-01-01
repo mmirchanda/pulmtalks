@@ -6,3 +6,8 @@
 .gd>h2{margin-top:36px}.gl{list-style:none;padding:0;margin:14px 0 0}.gl li{border-top:1px solid var(--line);padding:14px 0}.gl a{font:800 22px/1.2 "Baloo 2",system-ui,sans-serif}.gl span{display:block;color:var(--soft);max-width:75ch}
 @media(max-width:860px){.gw{grid-template-columns:minmax(0,1fr)}.gw aside{position:static;max-width:340px}}
 @media(max-width:640px){.gd table{font-size:14px}.gd th,.gd td{padding-right:9px}}
+.gh{display:flex;justify-content:space-between;align-items:end;gap:32px}.gh svg{flex:none}.gd .crumb{color:#ffc0b5;font-weight:700}
+.gd article{max-width:none;display:grid;gap:18px}.gd article>*{min-width:0}.gc{background:var(--tint);border-radius:28px;padding:26px 30px}.gc>p,.gc>ul,.gc>ol{max-width:66ch}.gd article .gc>h2:first-child,.gd article .gc>h3:first-child,.gd .gr h2{margin-top:0}.gc h3{color:#ffc0b5}.gc.sm h3{color:#fff;font-size:27px}.gc li::marker{color:var(--coral);font-weight:800}.gc>:last-child{margin-bottom:0}
+.gc.hot{background:var(--coral);color:#2a0d0a}.gd .gc.hot sup,.gc.hot h3,.gc.hot li::marker{color:#2a0d0a}.gr{padding:14px 30px 0}
+.gl li{border:0;background:var(--tint);border-radius:22px;padding:18px 24px;margin-bottom:12px}
+@media(max-width:640px){.gh svg{width:84px}.gc{padding:22px 20px}.gr{padding:10px 4px 0}}
