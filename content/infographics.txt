@@ -1,11 +1,13 @@
 # INFOGRAPHICS
 # 1. Upload the picture to the "infographics" folder.  2. Copy a block here and change the words.
 # Image: the exact file name, including capital letters. Keep three dashes between posts. Newest first.
+# Page: optional. The address of the readable page, if there is one in the "guides" folder.
 # Alt: one sentence saying what the picture shows, for people who cannot see it.
 
 Title: Ventilation at a glance
 Tag: Mechanical ventilation
 Image: ventilation-at-a-glance.png
+Page: guides/ventilation-at-a-glance.html
 Text: Starting settings for eleven kinds of patient, plus tidal volume by height.
 Alt: A list of eleven patient types with starting tidal volume, PEEP, rate, CO2 and oxygen goals, followed by a table of tidal volume by height for women and men.
 Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/
@@ -15,6 +17,7 @@ Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/
 Title: Ventilator basics
 Tag: Mechanical ventilation
 Image: ventilator-basics.png
+Page: guides/ventilator-basics.html
 Text: Four settings, four modes, and how to read peak and plateau pressure.
 Alt: A guide to FiO2, PEEP, rate and tidal volume, four common ventilator modes, and a pressure curve showing peak 28, plateau 22, PEEP 8 and driving pressure 14.
 Source: https://pubmed.ncbi.nlm.nih.gov/10793162/
@@ -24,6 +27,7 @@ Source: https://pubmed.ncbi.nlm.nih.gov/10793162/
 Title: Ventilation in ARDS and on ECMO
 Tag: Mechanical ventilation
 Image: ventilation-ards-ecmo.png
+Page: guides/ventilation-ards-ecmo.html
 Text: Four limits to stay inside, what to add when oxygen is poor, and how to rest the lung on ECMO.
 Alt: ARDS limits for tidal volume, plateau and driving pressure, steps for low oxygen where ATS and ESICM agree or differ, and bars showing lower ventilator settings on ECMO.
 Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/
@@ -33,6 +37,7 @@ Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/
 Title: Ventilation: COPD, obesity, pregnancy
 Tag: Mechanical ventilation
 Image: ventilation-airtrapping-obesity-pregnancy.png
+Page: guides/ventilation-airtrapping-obesity-pregnancy.html
 Text: Time to exhale, a heavy chest wall, and why a CO2 of 40 is high in pregnancy.
 Alt: Three sections. Trapped air in COPD and asthma and how slower rates help, how the chest wall takes part of the plateau pressure in obesity, and oxygen and CO2 goals in pregnancy.
 Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7652057/
@@ -42,6 +47,7 @@ Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7652057/
 Title: Ventilation: brain, transplant, blood
 Tag: Mechanical ventilation
 Image: ventilation-brain-transplant-blood.png
+Page: guides/ventilation-brain-transplant-blood.html
 Text: CO2 and the brain, sizing breaths to the donor, severe anemia, and smoke inhalation.
 Alt: Four sections. CO2 and oxygen targets in brain injury with the PROLABI trial, tidal volume from donor size after lung transplant, dissolved oxygen in severe anemia, and treating carbon monoxide and cyanide.
 Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7655906/
@@ -51,6 +57,7 @@ Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7655906/
 Title: Ventilation trials to know
 Tag: Mechanical ventilation
 Image: ventilation-trials.png
+Page: guides/ventilation-trials.html
 Text: Twelve studies from ARMA to UK-ROX, with the main result of each.
 Alt: A list of twelve ventilation studies from 2000 to 2025 with bars comparing the main result in each group.
 Source: https://pubmed.ncbi.nlm.nih.gov/10793162/
@@ -78,6 +85,7 @@ Source: https://www.mdpi.com/2077-0383/13/3/859
 Title: Bronchiectasis: the daily workup
 Tag: Bronchiectasis and NTM
 Image: bronchiectasis-daily-workup.png
+Page: guides/bronchiectasis-daily-workup.html
 Text: Five steps from first CT to MAC, checked against the CHEST 2026, ERS 2025 and 2020 NTM guidelines.
 Alt: A five step guide to bronchiectasis. Suspect it, read the CT, find the cause, treat, and what to do if it is MAC, including drug choices with and without cavities. Ends with when to refer and references.
 Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13796974/
@@ -87,6 +95,7 @@ Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13796974/
 Title: Bronchiectasis: what changed
 Tag: Bronchiectasis and NTM
 Image: bronchiectasis-what-changed.png
+Page: guides/bronchiectasis-what-changed.html
 Text: The 2025 and 2026 guideline changes, and the trials worth reading: ASPEN, EMBRACE, BAT, BLESS, PROMIS, CLEAR, CONVERT, ENCORE and MAC2v3.
 Alt: A list of what changed in the ERS 2025 and CHEST 2026 bronchiectasis guidelines, followed by the main result of each key trial and references.
 Source: https://publications.ersnet.org/content/erj/66/6/2501126
@@ -96,6 +105,7 @@ Source: https://publications.ersnet.org/content/erj/66/6/2501126
 Title: Pre-capillary or post-capillary?
 Tag: Pulmonary hypertension
 Image: ph-wedge-and-pvr.png
+Page: guides/ph-wedge-and-pvr.html
 Text: Two numbers from the right heart cath sort PH into its hemodynamic types.
 Alt: A two by two grid. With wedge 15 or less, PVR above 2 is pre-capillary PH and PVR 2 or less is unclassified. With wedge above 15, PVR above 2 is combined PH and PVR 2 or less is isolated post-capillary PH.
 Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9949382/
@@ -105,6 +115,7 @@ Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9949382/
 Title: Four kinds of shock
 Tag: Critical care
 Image: four-kinds-of-shock.png
+Page: guides/four-kinds-of-shock.html
 Text: The classic patterns of output, resistance, venous pressure and venous oxygen. Some patients have more than one.
 Alt: A table of shock types. Hypovolemic has low cardiac index, high resistance, low CVP and low ScvO2. Cardiogenic has low index, high resistance, high CVP and low ScvO2. Obstructive has low index, high or normal resistance, high CVP and low or normal ScvO2. Distributive has high or normal index, low resistance, low or normal CVP and high ScvO2.
 Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10606987/
@@ -114,6 +125,7 @@ Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10606987/
 Title: Transudate or exudate?
 Tag: Pleural disease
 Image: lights-criteria.png
+Page: guides/lights-criteria.html
 Text: Light's criteria on one page, with the trap that catches people on diuretics.
 Alt: Light's criteria. The fluid is an exudate if any one is true. Fluid to serum protein ratio above 0.5, fluid to serum LDH ratio above 0.6, or fluid LDH above two thirds of the upper limit of normal for serum.
 Source: https://www.aafp.org/pubs/afp/issues/2006/0401/p1211.html
